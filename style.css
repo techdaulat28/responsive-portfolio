@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* ------------------------------
+   General Styles
+--------------------------------*/
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fafb; /* Light background */
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* ------------------------------
+   Header & Navigation
+--------------------------------*/
+header {
+  background-color: #004aad; /* Deep blue */
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: white;
+  color: #004aad;
+  border-radius: 4px;
+}
+
+/* ------------------------------
+   Section Spacing
+--------------------------------*/
+section {
+  padding: 40px 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #004aad;
+  border-bottom: 3px solid #004aad;
+  padding-bottom: 5px;
+}
+
+/* ------------------------------
+   About Section
+--------------------------------*/
+#about img {
+  display: block;
+  margin: 15px auto;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* ------------------------------
+   Projects Section
+--------------------------------*/
+#projects ul {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+/* ------------------------------
+   Skills Table
+--------------------------------*/
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #004aad;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* ------------------------------
+   Contact Form
+--------------------------------*/
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-family: 'Poppins', sans-serif;
+}
+
+input[type="submit"], button {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover, button:hover {
+  background-color: #006eff;
+}
+
+/* ------------------------------
+   Footer
+--------------------------------*/
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #004aad;
+  color: white;
+  margin-top: 40px;
+}
+
+/* ------------------------------
+   Back to Top Button
+--------------------------------*/
+#top-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.3);
+}
+
+#top-btn:hover {
+  background-color: #006eff;
+}/* For Mobile (width < 600px) */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  nav ul li {
+    display: block;
+    margin: 8px 0;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  table th, table td {
+    font-size: 14px;
+    padding: 6px;
+  }
+
+  form input, form textarea {
+    font-size: 14px;
+  }
+}
+
+/* For Tablets (600px – 900px) */
+@media (max-width: 900px) {
+  nav ul li {
+    margin: 5px 10px;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  section {
+    max-width: 95%;
+  }
+}
+
+/* For Large Screens */
+@media (min-width: 1200px) {
+  section {
+    max-width: 1000px;
+  }
+}
